@@ -1,1 +1,1 @@
-how to use this # very cool resource
+how to use this **very cool resource**
